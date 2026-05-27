@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>俄罗斯方块</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="board-wrapper">
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <div id="side-panel">
+      <div class="panel-section">
+        <div class="label">NEXT</div>
+        <canvas id="next-canvas"></canvas>
+      </div>
+      <div class="panel-section">
+        <div class="label">SCORE</div>
+        <div id="score" class="value">0</div>
+      </div>
+      <div class="panel-section">
+        <div class="label">LEVEL</div>
+        <div id="level" class="value">1</div>
+      </div>
+      <div class="panel-section">
+        <div class="label">LINES</div>
+        <div id="lines" class="value">0</div>
+      </div>
+      <div class="panel-section">
+        <div id="game-status" class="status"></div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
